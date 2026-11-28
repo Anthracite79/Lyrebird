@@ -1,0 +1,14 @@
+*.aab
+*.apk
+*.iml
+*.jks
+*.keystore
+.DS_Store
+.gradle/
+.idea/
+build/
+keystore.properties
+local.properties
+server/config.php
+server/data/*
+!server/data/.htaccess
