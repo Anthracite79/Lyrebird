@@ -178,7 +178,7 @@ class MainActivity : Activity() {
         val topBar = LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL
             setPadding(dp(16), dp(10), dp(10), dp(6))
-            addView(ImageView(this@MainActivity).apply { setImageResource(R.drawable.ic_launcher_fg) },
+            addView(ImageView(this@MainActivity).apply { setImageResource(R.drawable.ic_launcher_art) },
                 LinearLayout.LayoutParams(dp(36), dp(36)).apply { marginEnd = dp(12) })
             addView(tabSeg.view, LinearLayout.LayoutParams(0, WRAP_CONTENT, 1f))
             addView(iconButton(R.drawable.ic_log, BODY, 44) { showLogDialog() })
