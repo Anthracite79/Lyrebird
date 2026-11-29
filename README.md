@@ -4,6 +4,8 @@
 <p align="center"><b>A crowd-voted party jukebox: guests choose, the phone plays, the night flows.</b></p>
 <p align="center">Free · Open source (MIT) · Android + PHP</p>
 
+<p align="center"><img src="brand/screenshot.png" width="300" alt="Screenshot"></p>
+
 Lyrebird turns any Android phone and a cheap web host into a jukebox the whole room controls. Guests scan a QR code, search the catalogue and vote. The phone plays the winners through its own crossfading player, pacing the night so it builds instead of lurching between songs.
 
 ## Who it's for
